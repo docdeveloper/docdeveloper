@@ -20,6 +20,7 @@ I feel most comfortable using:
 - Kubernetes
 - Bash
 - Git
+- Claude Code
 
 I have some experience using:
 - Kotlin
@@ -27,7 +28,7 @@ I have some experience using:
 
 ## Personal projects
 
-In my free time, I’m the producer and a co-host of a podcast about technical aspects of delivering software documentation - [“Tech Writer codes” (in Polish)](https://techwriterkoduje.pl). 
+In my free time, I’m the host of a podcast about technical documentation and coding - [“Tech Writer codes” (in Polish)](https://techwriterkoduje.pl). 
 
 I’m also a co-chair of [techwriter.pl](https://techwriter.pl), the only Polish site about technical communication. 
 
